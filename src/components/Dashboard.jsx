@@ -181,7 +181,7 @@ export default function EpimetheusDashboard() {
 
             <div>
 
-              <h1 className="text-2xl font-bold text-white">Project Epimetheus</h1>
+              <h1 className="text-2xl font-bold text-white">Epimetheus</h1>
 
               <p className="text-sm" style={{ color: '#D1D2D3' }}>Slack → Docs Automation</p>
 
@@ -791,11 +791,11 @@ export default function EpimetheusDashboard() {
 
               <div className="pt-4 border-t" style={{ borderColor: '#3F0E40' }}>
 
-                <h3 className="text-lg font-semibold text-white mb-4">About Project Epimetheus</h3>
+                <h3 className="text-lg font-semibold text-white mb-4">About Epimetheus</h3>
 
                 <div className="space-y-2 text-sm" style={{ color: '#D1D2D3' }}>
 
-                  <p>Project Epimetheus automatically tracks Slack messages and updates Google Docs.</p>
+                  <p>Epimetheus automatically tracks Slack messages and updates Google Docs.</p>
 
                   <p>Your data is isolated using your User ID. No authentication required - just start using it!</p>
 

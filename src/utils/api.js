@@ -1,5 +1,5 @@
 /**
- * API utility functions for Project Epimetheus
+ * API utility functions for Epimetheus
  * 
  * These functions will connect to the backend API when it's available.
  * For now, they're stubbed out to show the expected interface.
